@@ -588,8 +588,7 @@ Exiting system. Thank you!
   <tr>
     <td>
       <!-- NOTE: Palitan ang link sa ibaba kung gagamit ng sariling picture ni Macaraig, Brenlesly -->
-      <img src="[![Uploading 929889170_1144196924686120_5057922159914180048_n.jpg…]()
-](https://scontent.fmnl37-1.fna.fbcdn.net/v/t1.15752-9/929889170_1144196924686120_5057922159914180048_n.jpg?stp=dst-jpg_tt6&cstp=mx747x883&ctp=s747x883&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEjXpp80pWFofUnwagGBlt4m701glVzmF-bvTWCVXOYX06B7pGsSiC6xItseJ4SRbRoAp7-9zPdsPh9m_DC-OR1&_nc_ohc=zhRNunUAajYQ7kNvwF_kItS&_nc_oc=Adq41Teb7WsU66opGmVf7ZDY5ipNt3UwAAH0UEqD6lhXJ12RJFDjpGvyOUbgIUXwMxA&_nc_zt=23&_nc_ht=scontent.fmnl37-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AEsdm0A3Ctux2TW3NzRp0RMRFXS37lU09MNikl7EqE9IA&oe=6B30E37C)" width="100" />
+      <img src="https://github.com/brenleslymacaraig.png" width="100" />
     </td>
     <td>
       <b>Macaraig, Brenlesly</b><br>
@@ -613,12 +612,12 @@ Exiting system. Thank you!
   <tr>
     <td>
       <!-- NOTE: Palitan ang link sa ibaba kung gagamit ng sariling picture ni Villanueva, Abegail -->
-      <img src="[https://github.com/villanuevaabegail603-ux.png](https://scontent.fmnl37-1.fna.fbcdn.net/v/t1.15752-9/933979299_1153681417410595_4658419974784732106_n.jpg?stp=dst-jpg_tt6&cstp=mx360x360&ctp=s360x360&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFVyyGBzacu_IUjd0RS-ESG6Eau2oTIEnfoRq7ahMgSd3hspgscYiGnIacXzaBev9SHw3FWlfsuhp5wQoJTeImj&_nc_ohc=Rd3gzT-bfw8Q7kNvwGvSDVT&_nc_oc=Ado1IwszF84S8s0659fy-eM_euTGKyUr--YuvHjfI0KTk9l7AU8TLgMtcHtzvM8SkuA&_nc_zt=23&_nc_ht=scontent.fmnl37-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AEPeP6Z1fAzRU5NjBJi9928lY9s4LXizSDRvcjITM3T2A&oe=6B30ED5D)" width="100" />
+      <img src="https://github.com/villanuevaabegail603-ux.png" width="100" />
     </td>
     <td>
       <b>Villanueva, Abegail</b><br>
       <a href="https://github.com/villanuevaabegail603-ux">
-        <img src="blob:https://www.facebook.com/c65367e6-67d9-48e9-a26a-2f3602fbe4cc&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
       </a>
     </td>
   </tr>
